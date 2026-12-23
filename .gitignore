@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+models/*.gguf
+archive-cache/
+data/*.parquet
+results/final/
+results/tuning_predictions.parquet
