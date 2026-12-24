@@ -1,0 +1,10 @@
+# Day 3 data note
+Source: Ribeiro & West, YouNiverse, ICWSM 2021. DOI https://doi.org/10.5281/zenodo.4650046 . Documentation https://github.com/epfl-dlab/YouNiverse . CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ . The pinned research mirror is https://huggingface.co/datasets/matcav/youniverse/tree/d63357e8aaceeeac5676c46bb5ebdb13dca6bac4 . No new scraping or creator contact. Use these records only for this challenge.
+
+Read English metadata shards 00000–00075 of 730 plus the English channel table. Kept records crawled on 30 October 2019, deduplicated video IDs, selected dated titled posts with numeric views and known subscribers, and removed names, descriptions and comments. Deterministic creator aliases. Inclusion required >=40 training-period posts spanning at least 365 days. Outcome: organic video views. Channel subscriber snapshot (27 October 2019) is used only for rate card, cap and most-followed baseline.
+
+570 creators, 246,974 posts published January 2017–September 2019. Counts in ascending price bands are 0 / 274 / 183 / 79 / 34. Seed 27017. The 57 unseen aliases, exact split and processed-file hashes are in data/manifest.json. Their histories are excluded from the development file. The sealed file includes their records and every creator’s final-period posts.
+
+Train before 11 June 2019; tune 11 June–5 August; reserve 6 August–30 September inclusive. The final day is 30 days before collection. For each prediction, an outcome becomes eligible seven days after publication. Training and calibration labels also respect this maturity lag before tuning begins. The last 56 mature training days calibrate intervals. Break same-day ties by post ID.
+
+Coverage gaps: one historical English-language snapshot, active channels above 10k subscribers, first-shard and publication filters, partial posting histories and unavailable or deleted videos. Organic views and title keywords do not prove paid performance or audience demographics. Roster, split and seed changes after the Day 3 handoff require mentor approval.

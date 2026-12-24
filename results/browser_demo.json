@@ -1,0 +1,38 @@
+[
+  {
+    "budget": 1000000,
+    "spend": 996000,
+    "tokens": 246,
+    "seconds": 3.48,
+    "approval": "Pending review",
+    "creators": 5,
+    "answer": "Review the allocations and evidence before approving."
+  },
+  {
+    "budget": 1000000,
+    "spend": 996000,
+    "tokens": 419,
+    "seconds": 1.08,
+    "approval": "Pending review",
+    "creators": 5,
+    "answer": "C69ce6fd683 \u2014 held after agent disagreement. Model range per post: 28,401\u2013551,907 views."
+  },
+  {
+    "budget": 600000,
+    "spend": 600000,
+    "tokens": 460,
+    "seconds": 0.31,
+    "approval": "Pending review",
+    "creators": 8,
+    "answer": "The new budget changes the per-creator cap. Review the revised purchases."
+  },
+  {
+    "budget": 600000,
+    "spend": 600000,
+    "tokens": 495,
+    "seconds": 0.32,
+    "approval": "Approved",
+    "creators": 8,
+    "answer": "Recommendation approved for this session. No funds are transferred."
+  }
+]

@@ -1,0 +1,41 @@
+draw,method,spike,gap,swap
+0,auditor,0,2,2
+0,jump baseline,0,1,0
+1,auditor,0,2,3
+1,jump baseline,1,1,2
+2,auditor,0,2,2
+2,jump baseline,0,0,2
+3,auditor,1,2,1
+3,jump baseline,1,0,0
+4,auditor,0,0,1
+4,jump baseline,0,0,0
+5,auditor,0,1,2
+5,jump baseline,0,2,0
+6,auditor,0,3,1
+6,jump baseline,1,1,0
+7,auditor,1,2,2
+7,jump baseline,1,0,2
+8,auditor,0,1,3
+8,jump baseline,0,0,1
+9,auditor,0,1,2
+9,jump baseline,1,0,0
+10,auditor,0,3,3
+10,jump baseline,1,1,1
+11,auditor,0,1,3
+11,jump baseline,1,1,0
+12,auditor,0,1,3
+12,jump baseline,0,1,1
+13,auditor,1,2,0
+13,jump baseline,0,0,0
+14,auditor,0,2,3
+14,jump baseline,0,1,1
+15,auditor,0,1,3
+15,jump baseline,0,0,0
+16,auditor,1,1,2
+16,jump baseline,0,0,3
+17,auditor,1,1,1
+17,jump baseline,0,0,1
+18,auditor,0,2,3
+18,jump baseline,1,0,2
+19,auditor,0,1,2
+19,jump baseline,1,1,0

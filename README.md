@@ -36,12 +36,6 @@ Views at collection are an allowed proxy for prior results under the single-snap
 ## Disclosure
 OpenAI ChatGPT/Codex assisted with research, code, testing and writing. Data: YouNiverse by Manoel Horta Ribeiro and Robert West (CC BY 4.0). Models: project-trained scikit-learn HistGradientBoostingRegressor and Ridge; Qwen/Qwen2.5-0.5B-Instruct-GGUF, Q4_K_M, Apache 2.0, revision 9217f5db79a29953eb74d5343926648285ec7e67. CPython, pandas, NumPy, SciPy/HiGHS, PyArrow, joblib, llama-cpp-python/llama.cpp, HTML/CSS/JavaScript. Report and demo production used ReportLab, Playwright/Chromium and FFmpeg/Flite. Review this work as a team before presenting.
 
-## Publishing the verified development snapshot
-The downloadable source ZIP includes publish/Made.bundle, a portable Git repository for this development version. It excludes raw post-level data and local language-model weights. To publish using a GitHub login that has write access, run the following from the extracted project folder. The push is a normal fast-forward push; it will stop if the remote has incompatible changes.
+## Try the browser replay
 
-    git clone publish/Made.bundle Made-publish
-    cd Made-publish
-    git remote set-url origin https://github.com/tusharmaviii26/Made.git
-    git push -u origin main
-
-The development commit is not the organizer's Day 12 submission. The staging ZIP contains the development PDF and the team-supplied repository URL. It still needs the final report after the official freeze and a working repository for judges.
+Download demo/index.html and open it in a browser. It works offline and uses the saved candidate forecasts and agent decisions from five development dates. Change the budget, inspect a creator, ask a supported follow-up and approve. For new briefs and language-model conversation, run the Python app above.
